@@ -1,2 +1,2 @@
-# radova-core.github.io
+# radova linux package repository
 Package repository main site
