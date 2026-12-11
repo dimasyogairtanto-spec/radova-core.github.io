@@ -1,2 +1,2 @@
-# radova linux package repository
+# Radova Linux Package Repository
 Package repository main site
